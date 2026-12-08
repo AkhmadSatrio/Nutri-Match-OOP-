@@ -1,0 +1,21 @@
+# Environment & secret files
+.env
+.env.*
+*.env
+
+# Compiled Java outputs
+bin/
+out/
+*.class
+
+# Logs & crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS & editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

@@ -1,0 +1,17 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/mysql-connector-j.jar",
+        "lib/javafx-sdk/javafx.base.jar",
+        "lib/javafx-sdk/javafx.controls.jar",
+        "lib/javafx-sdk/javafx.graphics.jar"
+    ],
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/*.class": true
+    }
+}

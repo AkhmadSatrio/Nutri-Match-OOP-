@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run NUTRI-MATCH (MainApp)",
+            "request": "launch",
+            "mainClass": "com.nutrimatch.MainApp",
+            "vmArgs": "--module-path lib/javafx-sdk --add-modules javafx.controls,javafx.graphics"
+        }
+    ]
+}
